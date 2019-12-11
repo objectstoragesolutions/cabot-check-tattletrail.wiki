@@ -22,7 +22,7 @@ How to do it?
    * `docker-compose build`
    * `docker-compose up`
 
-   After successful executing check which container name has Cabot app (`docker container ls` and find it in the list, it has docker-cabot_web_1 name or similar). Use it container name for the next step
+   After successful executing check which container name has Cabot app (`docker container ls` and find it in the list, it has docker-cabot_web_1 name or similar one). Use it container name for the next step
 
 4. Create new empty folder and inside it new Dockerfile. Type in next commands:
 
@@ -31,7 +31,7 @@ How to do it?
    * `RUN pip install -i https://test.pypi.org/simple/ cabot-check-tattletrail==0.9.0`
 
    Save it. Navigate to folder with this dockerfile using command window. Run command:
-   `docker build -t cabot:latest .`
+   * `docker build -t {YOUR_CABOT_APP_IMAGE_NAME} .`
 
 5. Navigate back to the folder with docker-compose file of Cabot.
    Run again:
