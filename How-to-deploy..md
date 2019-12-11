@@ -6,7 +6,7 @@
 
    Mentioned environment variables are **Critical** for Tattletrail plugin, so be sure you have set them up.
 
-   Tattletrail_url: host, where Tattletrail API app can be found and currently hosting.
+   **Tattletrail_URL**: host, where Tattletrail API app can be found and currently hosting.
    As example valid Tattletrail_url app variable should look like this:
 
    * `Tattletrail_URL=https://{your_host}/api/v1/monitor`
