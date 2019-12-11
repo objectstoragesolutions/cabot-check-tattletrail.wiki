@@ -4,7 +4,7 @@
    You should add your own application variables in order to use Tattletrail plugin.
    [default.env example](https://prnt.sc/q98twb)
 
-   Tagged environment variables are **### Critical** for Tattletrail plugin, so be sure you have set them up.
+   Mentioned environment variables are ###**Critical**### for Tattletrail plugin, so be sure you have set them up.
 
    Tattletrail_url: host, where Tattletrail API app can be found and currently hosting.
    As example valid Tattletrail_url app variable should look like this:
