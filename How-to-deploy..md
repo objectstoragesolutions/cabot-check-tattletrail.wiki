@@ -12,6 +12,9 @@
    * `Tattletrail_URL=https://{your_host}/api/v1/monitor`
 
    For REDIS_HOST,REDIS_PORT,REDIS_PASS use the same values you have used in Tattletrail app (check it docker-compose file).
+   TattleTrail API use bearer token auth. If you want to be able to create new monitors, you should get this token according to TattleTrails applications variables and set this value after Redis app variables as:
+AUTH_TOKEN=${YOUR_AUTH_TOKEN}.
+
 Save changes and close.
 
 3. Open dockerfile which is located in the same directory as docker-compose file. Add new command there:
