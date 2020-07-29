@@ -18,7 +18,7 @@ AUTH_TOKEN=${YOUR_AUTH_TOKEN}.
 Save changes and close.
 
 3. Open dockerfile which is located in the same directory as docker-compose file. Add new command there:
-   * `RUN pip install -i https://test.pypi.org/simple/ cabot-check-tattletrail==0.9.1`
+   * `RUN pip install -i https://test.pypi.org/simple/ cabot-check-tattletrail==1.1.4`
 It should look like [this](https://prnt.sc/q99qkw)
 
 4. Navigate back to the folder with docker-compose file of Cabot.
